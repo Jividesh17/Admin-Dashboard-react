@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --main-bg: #FAFBFB;
+  --main-dark-bg: #20232A;
+  --secondary-dark-bg: #33373E;
+  --light-gray: #F7F7F7;
+  --half-transparent: #00000080;
+  --light-blue: #03C9D7;
+  --hero-pattern: url('https://storyset.com/illustration/ecommerce-web-page/cuate#default&hide=&hide=simple');
+  
+}
+.dark {
+  --main-dark-bg: #020617;
+  --secondary-dark-bg: #33373E;
+  --light-gray: #111827;
+  --half-transparent: rgba(255, 255, 255, 0.06);
+  --light-blue: #03C9D7;
+  --hero-pattern: url('https://storyset.com/illustration/ecommerce-web-page/cuate#default&hide=&hide=simple');
+
+}
+
+
+body{
+    margin: 0;
+    padding:0;
+    font-family: "Open Sans", sans-serif;
+}
